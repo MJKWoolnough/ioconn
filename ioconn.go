@@ -1,5 +1,5 @@
 // Package ioconn allows any combination of an io.Reader, io.Writer and io.Closer to become a net.Conn.
-package ioconn // import "vimagination.zapto.org/ioconn"
+package ioconn
 
 import (
 	"cmp"
